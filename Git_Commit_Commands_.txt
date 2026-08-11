@@ -1,0 +1,582 @@
+# Git Last Commit Commands
+
+This document contains commonly used Git commands to inspect the **last
+commit** with usage and examples.
+
+------------------------------------------------------------------------
+
+## 1. git log -1
+
+Show the complete details of the last commit.
+
+**Usage**
+
+``` bash
+git log -1
+```
+
+**Example**
+
+``` bash
+git log -1
+```
+
+------------------------------------------------------------------------
+
+## 2. git log --oneline -1
+
+Show the last commit in one line.
+
+**Usage**
+
+``` bash
+git log --oneline -1
+```
+
+**Example**
+
+``` bash
+git log --oneline -1
+```
+
+------------------------------------------------------------------------
+
+## 3. git show
+
+Show complete details of the latest commit including the diff.
+
+**Usage**
+
+``` bash
+git show
+```
+
+**Example**
+
+``` bash
+git show
+```
+
+------------------------------------------------------------------------
+
+## 4. git rev-parse HEAD
+
+Show the full hash of the latest commit.
+
+**Usage**
+
+``` bash
+git rev-parse HEAD
+```
+
+**Example**
+
+``` bash
+git rev-parse HEAD
+```
+
+------------------------------------------------------------------------
+
+## 5. git rev-parse --short HEAD
+
+Show the short commit hash.
+
+**Usage**
+
+``` bash
+git rev-parse --short HEAD
+```
+
+**Example**
+
+``` bash
+git rev-parse --short HEAD
+```
+
+------------------------------------------------------------------------
+
+## 6. git log -1 --pretty=%B
+
+Show only the commit message.
+
+**Usage**
+
+``` bash
+git log -1 --pretty=%B
+```
+
+**Example**
+
+``` bash
+git log -1 --pretty=%B
+```
+
+------------------------------------------------------------------------
+
+## 7. git log -1 --pretty=%s
+
+Show only the commit subject.
+
+**Usage**
+
+``` bash
+git log -1 --pretty=%s
+```
+
+**Example**
+
+``` bash
+git log -1 --pretty=%s
+```
+
+------------------------------------------------------------------------
+
+## 8. git log -1 --pretty=%an
+
+Show the commit author.
+
+**Usage**
+
+``` bash
+git log -1 --pretty=%an
+```
+
+**Example**
+
+``` bash
+git log -1 --pretty=%an
+```
+
+------------------------------------------------------------------------
+
+## 9. git log -1 --pretty=%ae
+
+Show the author's email.
+
+**Usage**
+
+``` bash
+git log -1 --pretty=%ae
+```
+
+**Example**
+
+``` bash
+git log -1 --pretty=%ae
+```
+
+------------------------------------------------------------------------
+
+## 10. git log -1 --pretty=%ad
+
+Show the commit date.
+
+**Usage**
+
+``` bash
+git log -1 --pretty=%ad
+```
+
+**Example**
+
+``` bash
+git log -1 --pretty=%ad
+```
+
+------------------------------------------------------------------------
+
+## 11. git log -1 --pretty=%at
+
+Show the Unix timestamp of the last commit.
+
+**Usage**
+
+``` bash
+git log -1 --pretty=%at
+```
+
+**Example**
+
+``` bash
+git log -1 --pretty=%at
+```
+
+------------------------------------------------------------------------
+
+## 12. git log -1 --pretty="%H %s"
+
+Show the full commit hash with the commit message.
+
+**Usage**
+
+``` bash
+git log -1 --pretty="%H %s"
+```
+
+**Example**
+
+``` bash
+git log -1 --pretty="%H %s"
+```
+
+------------------------------------------------------------------------
+
+## 13. git log -1 --pretty="%h %s"
+
+Show the short commit hash with the commit message.
+
+**Usage**
+
+``` bash
+git log -1 --pretty="%h %s"
+```
+
+**Example**
+
+``` bash
+git log -1 --pretty="%h %s"
+```
+
+------------------------------------------------------------------------
+
+## 14. git show --name-only
+
+Show the files changed in the last commit.
+
+**Usage**
+
+``` bash
+git show --name-only
+```
+
+**Example**
+
+``` bash
+git show --name-only
+```
+
+------------------------------------------------------------------------
+
+## 15. git diff-tree --no-commit-id --name-only -r HEAD
+
+Show changed files without the diff.
+
+**Usage**
+
+``` bash
+git diff-tree --no-commit-id --name-only -r HEAD
+```
+
+**Example**
+
+``` bash
+git diff-tree --no-commit-id --name-only -r HEAD
+```
+
+------------------------------------------------------------------------
+
+## 16. git show --name-status
+
+Show changed files with their status.
+
+**Usage**
+
+``` bash
+git show --name-status
+```
+
+**Example**
+
+``` bash
+git show --name-status
+```
+
+------------------------------------------------------------------------
+
+## 17. git show --stat
+
+Show file change statistics.
+
+**Usage**
+
+``` bash
+git show --stat
+```
+
+**Example**
+
+``` bash
+git show --stat
+```
+
+------------------------------------------------------------------------
+
+## 18. git show --pretty="" HEAD
+
+Show only the diff.
+
+**Usage**
+
+``` bash
+git show --pretty="" HEAD
+```
+
+**Example**
+
+``` bash
+git show --pretty="" HEAD
+```
+
+------------------------------------------------------------------------
+
+## 19. git log -1 --pretty=format:"%h \| %an \| %ad \| %s"
+
+Display a custom formatted output.
+
+**Usage**
+
+``` bash
+git log -1 --pretty=format:"%h | %an | %ad | %s"
+```
+
+**Example**
+
+``` bash
+git log -1 --pretty=format:"%h | %an | %ad | %s"
+```
+
+------------------------------------------------------------------------
+
+## 20. git reflog -1
+
+Show the latest HEAD movement.
+
+**Usage**
+
+``` bash
+git reflog -1
+```
+
+**Example**
+
+``` bash
+git reflog -1
+```
+
+------------------------------------------------------------------------
+
+## 21. git log -1 -- `<file>`{=html}
+
+Show the last commit affecting a specific file.
+
+**Usage**
+
+``` bash
+git log -1 -- README
+```
+
+**Example**
+
+``` bash
+git log -1 -- README
+```
+
+------------------------------------------------------------------------
+
+## 22. git log -1 -- `<directory>`{=html}
+
+Show the last commit affecting a directory.
+
+**Usage**
+
+``` bash
+git log -1 -- src/
+```
+
+**Example**
+
+``` bash
+git log -1 -- src/
+```
+
+------------------------------------------------------------------------
+
+## 23. git log -1 --format=%H -- `<file>`{=html}
+
+Show only the commit hash for a file.
+
+**Usage**
+
+``` bash
+git log -1 --format=%H -- README
+```
+
+**Example**
+
+``` bash
+git log -1 --format=%H -- README
+```
+
+------------------------------------------------------------------------
+
+## 24. git blame
+
+Show the last commit for each line in a file.
+
+**Usage**
+
+``` bash
+git blame README
+```
+
+**Example**
+
+``` bash
+git blame README
+```
+
+------------------------------------------------------------------------
+
+## 25. git log -5 --oneline
+
+Show the last five commits.
+
+**Usage**
+
+``` bash
+git log -5 --oneline
+```
+
+**Example**
+
+``` bash
+git log -5 --oneline
+```
+
+------------------------------------------------------------------------
+
+# Last 5 Commits Commands
+
+## 26. git log -5 --oneline
+
+Show the last five commits in one line.
+
+**Usage**
+
+``` bash
+git log -5 --oneline
+```
+
+**Example**
+
+``` bash
+git log -5 --oneline
+```
+
+------------------------------------------------------------------------
+
+## 27. git log -5
+
+Show complete details of the last five commits.
+
+**Usage**
+
+``` bash
+git log -5
+```
+
+**Example**
+
+``` bash
+git log -5
+```
+
+------------------------------------------------------------------------
+
+## 28. git log -5 --graph --oneline
+
+Show the last five commits with a branch graph.
+
+**Usage**
+
+``` bash
+git log -5 --graph --oneline
+```
+
+**Example**
+
+``` bash
+git log -5 --graph --oneline
+```
+
+------------------------------------------------------------------------
+
+## 29. git log -5 --pretty=format:"%h \| %an \| %ad \| %s"
+
+Show the last five commits with the author, date, and commit message.
+
+**Usage**
+
+``` bash
+git log -5 --pretty=format:"%h | %an | %ad | %s"
+```
+
+**Example**
+
+``` bash
+git log -5 --pretty=format:"%h | %an | %ad | %s"
+```
+
+------------------------------------------------------------------------
+
+## 30. git log -5 --name-only
+
+Show the files changed in the last five commits.
+
+**Usage**
+
+``` bash
+git log -5 --name-only
+```
+
+**Example**
+
+``` bash
+git log -5 --name-only
+```
+
+------------------------------------------------------------------------
+
+## 31. git log -5 --stat
+
+Show file statistics for the last five commits.
+
+**Usage**
+
+``` bash
+git log -5 --stat
+```
+
+**Example**
+
+``` bash
+git log -5 --stat
+```
+
+------------------------------------------------------------------------
+
+## 32. git log -5 -p
+
+Show the last five commits with the complete code differences.
+
+**Usage**
+
+``` bash
+git log -5 -p
+```
+
+**Example**
+
+``` bash
+git log -5 -p
+```
